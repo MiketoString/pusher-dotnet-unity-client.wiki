@@ -1,4 +1,3 @@
-Welcome to the pusher-dotnet-unity-client wiki!
 
 
 Hi ,
@@ -16,4 +15,3 @@ It will not allow you to register event as it requires JIT and ios supports only
 Can't create issue / approach mike for same . May be he will look into this and might be able to change DLL .
 There is a fix for same but it require source code mentioned here .
 http://forum.unity3d.com/threads/executionengineexception-on-ios-only.113750/
-
