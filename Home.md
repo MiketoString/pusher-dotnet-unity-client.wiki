@@ -13,5 +13,5 @@ ExecutionEngineException: Attempting to JIT compile method '(wrapper managed-to-
 It will not allow you to register event as it requires JIT and ios supports only AOT .
 
 Can't create issue / approach mike for same . May be he will look into this and might be able to change DLL .
-There is a fix for same but it require source code mentioned here .
+There is a fix for same but it require source code . Quick fix mentioned here .
 http://forum.unity3d.com/threads/executionengineexception-on-ios-only.113750/
